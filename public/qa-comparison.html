@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TOONHUB — Visual QA</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; padding: 24px; color: #202426; background: #eef2f2; font-family: Arial, sans-serif; }
+      h1 { margin: 0 0 18px; font-size: 18px; letter-spacing: .08em; }
+      main { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+      figure { margin: 0; padding: 10px; border: 1px solid #c8d0d1; background: white; }
+      figure:last-child { grid-column: 1 / -1; }
+      img { display: block; width: 100%; height: auto; object-fit: contain; }
+      figcaption { padding: 9px 2px 1px; font-size: 11px; font-weight: 700; letter-spacing: .12em; }
+    </style>
+  </head>
+  <body>
+    <h1>TOONHUB / SOURCE + IMPLEMENTATION COMPARISON</h1>
+    <main>
+      <figure><img src="/qa/source-option1.png" alt="Selected source direction one" /><figcaption>SOURCE 01 — MINIMAL CHARACTER STAGE</figcaption></figure>
+      <figure><img src="/qa/source-option3.png" alt="Selected source direction three" /><figcaption>SOURCE 03 — EDITORIAL CHARACTER SYSTEM</figcaption></figure>
+      <figure><img src="/qa/implementation-desktop.png" alt="Implemented desktop home" /><figcaption>IMPLEMENTATION — 1440 × 1024</figcaption></figure>
+    </main>
+  </body>
+</html>
